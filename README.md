@@ -17,13 +17,15 @@ performance across 263 stores.
 | QVI_purchase_behaviour.csv | 72,637 | Customer segments |
 
 ## Project Structure
+
+```
 CartDNA/
 │
 ├── 📁 data/
-│   ├── 📁 raw/                        # Original files (NEVER edit)
+│   ├── 📁 raw/
 │   │   ├── QVI_purchase_behaviour.csv
 │   │   └── QVI_transaction_data.xlsx
-│   ├── 📁 processed/                  # Cleaned + merged data
+│   ├── 📁 processed/
 │   │   ├── merged_transactions.csv
 │   │   └── rfm_customer_segments.csv
 │   └── 📄 data_dictionary.md
@@ -35,7 +37,7 @@ CartDNA/
 │   └── 04_tableau_data_export.ipynb
 │
 ├── 📁 src/
-│   ├── init.py
+│   ├── __init__.py
 │   ├── data_cleaning.py
 │   ├── hypothesis_tests.py
 │   └── customer_segmentation.py
@@ -50,8 +52,8 @@ CartDNA/
 │   ├── Executive_Summary.pdf
 │   └── Business_Recommendations.pdf
 │
-├── 📁 images/                         # Charts from Python
-├── 📁 outputs/                        # KPIs + Tableau data
+├── 📁 images/
+├── 📁 outputs/
 │   ├── kpi_summary.csv
 │   ├── cluster_performance.csv
 │   └── tableau_ready.csv
@@ -60,6 +62,7 @@ CartDNA/
 ├── 📄 requirements.txt
 ├── 📄 analysis_pipeline.md
 └── 📄 .gitignore
+```
 
 ## Tech Stack
 - **Python** — Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, SciPy
